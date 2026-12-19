@@ -66,10 +66,17 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-media space-gallery" aria-label="Imágenes del proyecto Space Mission">
-              <img src="Astronauta de tamaño mediano.jpeg" alt="Astronauta dentro de una escena espacial" loading="lazy">
-              <img src="Nave espacial2 de tamaño mediano.jpeg" alt="Rampa de la nave sobre la superficie lunar" loading="lazy">
-              <img src="Espacio de tamaño mediano.jpeg" alt="Planeta en un entorno espacial" loading="lazy">
+            <div class="project-media project-carousel" data-carousel aria-label="Galería de imágenes de Space Mission">
+              <div class="carousel-stage" data-carousel-stage>
+                <figure class="carousel-slide" data-slide><img src="Astronauta de tamaño mediano.jpeg" alt="Astronauta dentro de una escena espacial" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Nave espacial2 de tamaño mediano.jpeg" alt="Rampa de la nave sobre la superficie lunar" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Espacio de tamaño mediano.jpeg" alt="Planeta en un entorno espacial" loading="lazy"></figure>
+              </div>
+              <div class="carousel-controls">
+                <button type="button" data-prev aria-label="Imagen anterior">←</button>
+                <span data-counter aria-live="polite">01 / 03</span>
+                <button type="button" data-next aria-label="Imagen siguiente">→</button>
+              </div>
             </div>
             <div class="project-info">
               <p class="project-kicker">01 / Animación · Narrativa 3D</p>
@@ -80,11 +87,17 @@
           </article>
 
           <article class="project-card">
-            <div class="project-media character-gallery" aria-label="Personaje terminado y estudios de modelado">
-              <img class="character-main" src="Gatito de tamaño mediano.jpeg" alt="Personaje de gato estilizado modelado en 3D" loading="lazy">
-              <img class="character-study" src="Windy1 de tamaño mediano.jpeg" alt="Estudio frontal de personaje fantástico en desarrollo" loading="lazy">
-              <img class="character-study" src="Windy2 de tamaño mediano.jpeg" alt="Estudio posterior de personaje fantástico en desarrollo" loading="lazy">
-              <span class="media-label">ESTUDIOS WIP</span>
+            <div class="project-media project-carousel" data-carousel aria-label="Galería del personaje y estudios de modelado">
+              <div class="carousel-stage" data-carousel-stage>
+                <figure class="carousel-slide" data-slide><img src="Gatito de tamaño mediano.jpeg" alt="Personaje de gato estilizado modelado en 3D" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Windy1 de tamaño mediano.jpeg" alt="Estudio frontal de personaje fantástico en desarrollo" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Windy2 de tamaño mediano.jpeg" alt="Estudio posterior de personaje fantástico en desarrollo" loading="lazy"></figure>
+              </div>
+              <div class="carousel-controls">
+                <button type="button" data-prev aria-label="Imagen anterior">←</button>
+                <span data-counter aria-live="polite">01 / 03</span>
+                <button type="button" data-next aria-label="Imagen siguiente">→</button>
+              </div>
             </div>
             <div class="project-info">
               <p class="project-kicker">02 / Modelado · Personajes</p>
@@ -107,9 +120,16 @@
           </article>
 
           <article class="project-card">
-            <div class="project-media vehicle-gallery" aria-label="Estudios de vehículos y entorno">
-              <img src="Auto de tamaño mediano.jpeg" alt="Vista superior de un automóvil azul en una ruta" loading="lazy">
-              <img src="Escena de tamaño mediano.jpeg" alt="Automóvil en una escena urbana nocturna" loading="lazy">
+            <div class="project-media project-carousel" data-carousel aria-label="Galería de estudios de vehículos y entorno">
+              <div class="carousel-stage" data-carousel-stage>
+                <figure class="carousel-slide" data-slide><img src="Escena de tamaño mediano.jpeg" alt="Automóvil en una escena urbana nocturna" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Auto de tamaño mediano.jpeg" alt="Vista superior de un automóvil azul en una ruta" loading="lazy"></figure>
+              </div>
+              <div class="carousel-controls">
+                <button type="button" data-prev aria-label="Imagen anterior">←</button>
+                <span data-counter aria-live="polite">01 / 02</span>
+                <button type="button" data-next aria-label="Imagen siguiente">→</button>
+              </div>
             </div>
             <div class="project-info">
               <p class="project-kicker">04 / Escena 3D · Vehículos</p>
