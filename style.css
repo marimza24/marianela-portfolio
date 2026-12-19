@@ -70,8 +70,9 @@ img{display:block;max-width:100%}
 .character-gallery .character-main{grid-row:1 / span 2;object-fit:cover}
 .character-gallery .character-study{object-fit:contain;background:#302d38}
 .media-label{position:absolute;right:12px;top:12px;padding:5px 8px;background:rgba(17,16,24,.86);border:1px solid rgba(203,181,255,.5);color:var(--accent-soft);font-size:.56rem;font-weight:800;letter-spacing:.12em}
-.vehicle-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;background:#0d0c12}
-.vehicle-gallery img{object-fit:cover}
+.vehicle-gallery{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:6px;padding:6px;background:#0d0c12}
+.vehicle-gallery img{object-fit:contain;background:#17151e}
+.vehicle-gallery img:last-child{background:#101016}
 .project-info{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:25px 25px 27px}
 .project-kicker{margin:0 0 11px;color:var(--accent);font-size:.62rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
 .project-info h3{margin:0 0 11px;font-size:1.36rem;line-height:1.16;letter-spacing:-.04em}
