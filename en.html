@@ -66,10 +66,17 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-media space-gallery" aria-label="Space Mission project images">
-              <img src="Astronauta de tamaño mediano.jpeg" alt="Astronaut inside a space scene" loading="lazy">
-              <img src="Nave espacial2 de tamaño mediano.jpeg" alt="Spacecraft ramp on the lunar surface" loading="lazy">
-              <img src="Espacio de tamaño mediano.jpeg" alt="Planet in a space environment" loading="lazy">
+            <div class="project-media project-carousel" data-carousel aria-label="Space Mission image gallery">
+              <div class="carousel-stage" data-carousel-stage>
+                <figure class="carousel-slide" data-slide><img src="Astronauta de tamaño mediano.jpeg" alt="Astronaut inside a space scene" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Nave espacial2 de tamaño mediano.jpeg" alt="Spacecraft ramp on the lunar surface" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Espacio de tamaño mediano.jpeg" alt="Planet in a space environment" loading="lazy"></figure>
+              </div>
+              <div class="carousel-controls">
+                <button type="button" data-prev aria-label="Previous image">←</button>
+                <span data-counter aria-live="polite">01 / 03</span>
+                <button type="button" data-next aria-label="Next image">→</button>
+              </div>
             </div>
             <div class="project-info">
               <p class="project-kicker">01 / Animation · 3D storytelling</p>
@@ -80,11 +87,17 @@
           </article>
 
           <article class="project-card">
-            <div class="project-media character-gallery" aria-label="Finished character and modeling studies">
-              <img class="character-main" src="Gatito de tamaño mediano.jpeg" alt="Stylized 3D cat character" loading="lazy">
-              <img class="character-study" src="Windy1 de tamaño mediano.jpeg" alt="Front study of a fantasy character in progress" loading="lazy">
-              <img class="character-study" src="Windy2 de tamaño mediano.jpeg" alt="Back study of a fantasy character in progress" loading="lazy">
-              <span class="media-label">WIP STUDIES</span>
+            <div class="project-media project-carousel" data-carousel aria-label="Character and modeling studies gallery">
+              <div class="carousel-stage" data-carousel-stage>
+                <figure class="carousel-slide" data-slide><img src="Gatito de tamaño mediano.jpeg" alt="Stylized 3D cat character" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Windy1 de tamaño mediano.jpeg" alt="Front study of a fantasy character in progress" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Windy2 de tamaño mediano.jpeg" alt="Back study of a fantasy character in progress" loading="lazy"></figure>
+              </div>
+              <div class="carousel-controls">
+                <button type="button" data-prev aria-label="Previous image">←</button>
+                <span data-counter aria-live="polite">01 / 03</span>
+                <button type="button" data-next aria-label="Next image">→</button>
+              </div>
             </div>
             <div class="project-info">
               <p class="project-kicker">02 / Modeling · Characters</p>
@@ -107,9 +120,16 @@
           </article>
 
           <article class="project-card">
-            <div class="project-media vehicle-gallery" aria-label="Vehicle and environment studies">
-              <img src="Auto de tamaño mediano.jpeg" alt="Top view of a blue car on a road" loading="lazy">
-              <img src="Escena de tamaño mediano.jpeg" alt="Car in a nighttime urban scene" loading="lazy">
+            <div class="project-media project-carousel" data-carousel aria-label="Vehicle and environment studies gallery">
+              <div class="carousel-stage" data-carousel-stage>
+                <figure class="carousel-slide" data-slide><img src="Escena de tamaño mediano.jpeg" alt="Car in a nighttime urban scene" loading="lazy"></figure>
+                <figure class="carousel-slide" data-slide hidden><img src="Auto de tamaño mediano.jpeg" alt="Top view of a blue car on a road" loading="lazy"></figure>
+              </div>
+              <div class="carousel-controls">
+                <button type="button" data-prev aria-label="Previous image">←</button>
+                <span data-counter aria-live="polite">01 / 02</span>
+                <button type="button" data-next aria-label="Next image">→</button>
+              </div>
             </div>
             <div class="project-info">
               <p class="project-kicker">04 / 3D scene · Vehicles</p>
